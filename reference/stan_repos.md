@@ -23,25 +23,25 @@ Character vector of repository URLs.
 
 ``` r
 stan_repos()
-#>                                                    Multiverse 
-#>                          "https://community.r-multiverse.org" 
-#>                                                          RSPM 
-#> "https://packagemanager.posit.co/cran/__linux__/noble/latest" 
-#>                                                          CRAN 
-#>                                    "https://cran.rstudio.com" 
-#>                                                               
-#>                          "https://community.r-multiverse.org" 
-#>                                                               
-#>                             "https://stan-dev.r-universe.dev" 
+#>                                                       Multiverse 
+#>                             "https://community.r-multiverse.org" 
+#>                                                             RSPM 
+#> "https://packagemanager.posit.co/cran/__linux__/resolute/latest" 
+#>                                                             CRAN 
+#>                                       "https://cran.rstudio.com" 
+#>                                                                  
+#>                             "https://community.r-multiverse.org" 
+#>                                                                  
+#>                                "https://stan-dev.r-universe.dev" 
 stan_repos(dev = TRUE)
-#>                                                 StanRUniverse 
-#>                             "https://stan-dev.r-universe.dev" 
-#>                                                          RSPM 
-#> "https://packagemanager.posit.co/cran/__linux__/noble/latest" 
-#>                                                          CRAN 
-#>                                    "https://cran.rstudio.com" 
-#>                                                               
-#>                          "https://community.r-multiverse.org" 
-#>                                                               
-#>                             "https://stan-dev.r-universe.dev" 
+#>                                                    StanRUniverse 
+#>                                "https://stan-dev.r-universe.dev" 
+#>                                                             RSPM 
+#> "https://packagemanager.posit.co/cran/__linux__/resolute/latest" 
+#>                                                             CRAN 
+#>                                       "https://cran.rstudio.com" 
+#>                                                                  
+#>                             "https://community.r-multiverse.org" 
+#>                                                                  
+#>                                "https://stan-dev.r-universe.dev" 
 ```

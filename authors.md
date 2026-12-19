@@ -14,7 +14,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/VisruthSK/stanflow/blob/v0.2.0/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/VisruthSK/stanflow/blob/main/DESCRIPTION)
 
 Srimath Kandali V (2026). *stanflow: A Mildly Opinionated Stan Bayesian
 Workflow*. R package version 0.2.0, <https://stanflow.visruth.com/>.

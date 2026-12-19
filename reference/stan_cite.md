@@ -92,7 +92,7 @@ stan_cite(path, quiet = TRUE)
 #>   title = {Tools for Working with Posterior Distributions},
 #>   author = {Paul-Christian Bürkner and Jonah Gabry and Matthew Kay and Aki Vehtari},
 #>   year = {2026},
-#>   note = {R package version 1.7.0, https://discourse.mc-stan.org},
+#>   note = {R package version 1.8.1, https://discourse.mc-stan.org},
 #>   url = {https://mc-stan.org/posterior/},
 #> }
 #> 
@@ -168,7 +168,7 @@ stan_cite(path, format = "bibentry", quiet = TRUE)
 #> <https://mc-stan.org/loo/>.
 #> 
 #> Bürkner P, Gabry J, Kay M, Vehtari A (2026). _Tools for Working with
-#> Posterior Distributions_. R package version 1.7.0,
+#> Posterior Distributions_. R package version 1.8.1,
 #> https://discourse.mc-stan.org, <https://mc-stan.org/posterior/>.
 #> 
 #> B\u00fcrkner P, Gabry J, Kay M, Vehtari A (2026). “posterior: Tools for
